@@ -1,0 +1,34 @@
+### Get all phones
+GET http://localhost:5000/api/phones
+
+
+### Get phone by id
+GET http://localhost:5000/api/phones/1
+
+
+### Create phone
+POST http://localhost:5000/api/phones
+Content-Type: application/json
+
+{
+  "model": "Galaxy S24",
+  "brand": "Samsung",
+  "manufactureYear": 2024,
+  "ramSize": 8,
+  "processor": "Exynos 2400",
+  "screenSize": 6.2,
+  "hasNfc": true
+}
+
+
+### Update phone by id
+PATCH http://localhost:5000/api/phones/1
+Content-Type: application/json
+
+{
+  "ramSize": 16
+}
+
+
+### Delete phone by id
+DELETE http://localhost:5000/api/phones/2
